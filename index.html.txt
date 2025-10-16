@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grishneshwar Jyotirlinga Temple</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #4a2c2a;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      background: #7b4b47;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #4a2c2a;
+    }
+    .gallery img {
+      width: 100%;
+      max-width: 300px;
+      margin: 1rem;
+      border-radius: 8px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    footer {
+      background: #4a2c2a;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Grishneshwar Jyotirlinga Temple</h1>
+    <p>The 12th Jyotirlinga of Lord Shiva</p>
+  </header>
+
+  <nav>
+    <a href="#history">History</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#spiritual">Spiritual Significance</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#travel">Travel Info</a>
+  </nav>
+
+  <section id="history">
+    <h2>📜 History & Legends</h2>
+    <p>
+      Grishneshwar Temple, located near the Ellora Caves in Maharashtra, is the twelfth and final Jyotirlinga mentioned in the Shiva Purana. The temple was restored in the 18th century by Rani Ahilyabai Holkar. According to legend, a devout woman named Kusuma worshipped a Shivalinga here, and her devotion led to the manifestation of the Jyotirlinga.
+    </p>
+  </section>
+
+  <section id="architecture">
+    <h2>🏛️ Architecture</h2>
+    <p>
+      The temple is built in traditional South Indian style using red volcanic rock. It features a beautifully carved Sabha Mandap, a towering Shikhara, and a sanctum housing the self-manifested Shivalinga.
+    </p>
+  </section>
+
+  <section id="spiritual">
+    <h2>🔱 Spiritual Significance</h2>
+    <p>
+      The name “Grishneshwar” means “Lord of Compassion.” Devotees believe that visiting this temple grants spiritual liberation. Unlike many other Jyotirlingas, women are allowed to enter the sanctum sanctorum here.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>🖼️ Gallery</h2>
+    <div class="gallery">
+      <img src="https://www.holidify.com/images/cmsuploads/compressed/Grishneshwar_20200320145908_20200320155121.jpg" alt="Temple Exterior">
+      <img src="https://templeconnect.com/wp-content/uploads/2022/02/Grishneshwar-Jyotirlinga-Temple-Maharashtra.jpg" alt="Temple Spire">
+      <img src="https://www.gosahin.com/go/p/b/1517742022_Grishneshwar-Jyotirlinga1.jpg" alt="Temple Courtyard">
+    </div>
+  </section>
+
+  <section id="travel">
+    <h2>🧭 Travel Guide</h2>
+    <ul>
+      <li><strong>Location:</strong> Verul, near Ellora Caves, Aurangabad, Maharashtra</li>
+      <li><strong>By Air:</strong> Aurangabad Airport (30 km)</li>
+      <li><strong>By Train:</strong> Aurangabad Railway Station</li>
+      <li><strong>Nearby Attractions:</strong> Ellora Caves, Daulatabad Fort, Bibi Ka Maqbara</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Grishneshwar Jyotirlinga Temple | Designed by Aditya</p>
+  </footer>
+</body>
+</html>
